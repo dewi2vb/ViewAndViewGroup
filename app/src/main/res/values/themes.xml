@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== -->
+    <!-- BASE THEME -->
+    <!-- ===================== -->
+    <style name="Base.Theme.ViewAndViewGroup"
+        parent="Theme.Material3.DayNight">
+
+        <item name="colorPrimary">@color/gray</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/orange_light</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+    </style>
+
+    <style name="Theme.ViewAndViewGroup"
+        parent="Base.Theme.ViewAndViewGroup" />
+
+    <!-- ===================== -->
+    <!-- BASE TEXT STYLE -->
+    <!-- ===================== -->
+    <style name="TextContent">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <!-- ===================== -->
+    <!-- HEADLINE -->
+    <!-- ===================== -->
+    <style name="TextContent.HeadlineMedium">
+        <item name="android:layout_marginHorizontal">16dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Material3.HeadlineMedium</item>
+    </style>
+
+    <style name="TextContent.HeadlineMedium.Bold">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ===================== -->
+    <!-- TITLE -->
+    <!-- ===================== -->
+    <style name="TextContent.TitleMedium">
+        <item name="android:textAppearance">@style/TextAppearance.Material3.TitleMedium</item>
+    </style>
+
+    <style name="TextContent.TitleMedium.Bold">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextContent.TitleMedium.Bold.MarginLeftRight">
+        <item name="android:layout_marginHorizontal">16dp</item>
+    </style>
+
+    <!-- ===================== -->
+    <!-- BODY -->
+    <!-- ===================== -->
+    <style name="TextContent.BodyMedium">
+        <item name="android:textAppearance">@style/TextAppearance.Material3.BodyMedium</item>
+    </style>
+
+    <style name="TextContent.BodyMedium.Gray">
+        <item name="android:textColor">@color/gray_dark</item>
+    </style>
+
+    <style name="TextContent.BodyMedium.Gray.MarginLeftRight">
+        <item name="android:layout_marginHorizontal">16dp</item>
+    </style>
+
+    <style name="TextContent.BodyMedium.White">
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <style name="TextContent.BodyMedium.White.MarginAll">
+        <item name="android:layout_margin">16dp</item>
+    </style>
+
+    <style name="TextContent.BodyMedium.Bold">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ===================== -->
+    <!-- BUTTON STYLE -->
+    <!-- ===================== -->
+
+    <style name="ButtonGeneral">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginHorizontal">16dp</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+
+    <style name="ButtonGeneral.SecondaryVariant">
+        <item name="android:backgroundTint">@color/orange_light</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>
